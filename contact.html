@@ -102,7 +102,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Lato:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=107">
+  <link rel="stylesheet" href="css/style.css?v=157">
 </head>
 <body itemscope itemtype="https://schema.org/ContactPage">
 
@@ -319,64 +319,58 @@
         </div>
 
         <div class="contact-form">
-          <div class="form-message" role="alert">
-            <svg class="form-message__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="m3 12 3 3 15-9-3 3-3-3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
-              <path d="M6 15v4l3-2 3 2v-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-            <p class="form-message__text"></p>
-          </div>
-          <form id="contact-form" action="#" method="post">
+          <form id="contact-form" method="post">
+            <p class="contact-form__status" data-cwd-contact-status role="status" aria-live="polite" hidden></p>
             <div class="form-group">
               <label for="name">Full Name</label>
-              <input type="text" id="name" name="name" required autocomplete="name" placeholder="Your full name">
+              <input type="text" id="name" name="Full Name" required autocomplete="name" placeholder="Your full name">
             </div>
 
             <div class="form-group">
               <label for="email">Email Address</label>
-              <input type="email" id="email" name="email" required autocomplete="email" placeholder="your.email@example.com">
+              <input type="email" id="email" name="Email" required autocomplete="email" placeholder="your.email@example.com">
             </div>
 
             <div class="form-group">
               <label for="interest">Which Experience Interests You Most?</label>
-              <select id="interest" name="interest" required>
+              <select id="interest" name="Experience Interest" required>
                 <option value="" selected disabled>Please select an option</option>
-                <option value="mombasa">Mombasa Beach Escape</option>
-                <option value="safari">Safari</option>
-                <option value="coastal">Coastal Escape</option>
-                <option value="culture">Cultural Journey</option>
-                <option value="combination">Safari &amp; Beach Combination</option>
-                <option value="zanzibar">Zanzibar Beach Packages</option>
-                <option value="malaysia-singapore">Malaysia &amp; Singapore Sensation</option>
-                <option value="dubai">Dubai Family Beachfront Escape</option>
-                <option value="nairobi-national-park">Nairobi National Park Half-Day Game Drive</option>
-                <option value="custom">Custom Itinerary</option>
+                <option value="Mombasa Beach Escape">Mombasa Beach Escape</option>
+                <option value="Safari">Safari</option>
+                <option value="Coastal Escape">Coastal Escape</option>
+                <option value="Cultural Journey">Cultural Journey</option>
+                <option value="Safari &amp; Beach Combination">Safari &amp; Beach Combination</option>
+                <option value="Zanzibar Beach Packages">Zanzibar Beach Packages</option>
+                <option value="Malaysia &amp; Singapore Sensation">Malaysia &amp; Singapore Sensation</option>
+                <option value="Dubai Family Beachfront Escape">Dubai Family Beachfront Escape</option>
+                <option value="Nairobi National Park Half-Day Game Drive">Nairobi National Park Half-Day Game Drive</option>
+                <option value="Custom Itinerary">Custom Itinerary</option>
               </select>
             </div>
 
             <div class="form-group">
               <label for="dates">Preferred Travel Dates</label>
-              <input type="text" id="dates" name="dates" placeholder="e.g. July 2026, flexible">
+              <input type="text" id="dates" name="Preferred Travel Dates" placeholder="e.g. July 2026, flexible">
             </div>
 
             <div class="form-group">
               <label for="travellers">Number of Travellers</label>
-              <input type="text" id="travellers" name="travellers" placeholder="e.g. 2 adults, 2 children">
+              <input type="text" id="travellers" name="Number of Travellers" placeholder="e.g. 2 adults, 2 children">
             </div>
 
             <fieldset class="form-group form-budget">
               <legend>Approximate Budget</legend>
               <div class="form-budget__options">
                 <label class="form-budget__option">
-                  <input type="radio" name="budget" value="under-3000">
+                  <input type="radio" name="Approximate Budget" value="Under US$3,000">
                   <span>Under US$3,000</span>
                 </label>
                 <label class="form-budget__option">
-                  <input type="radio" name="budget" value="3000-6000">
+                  <input type="radio" name="Approximate Budget" value="US$3,000 – 6,000">
                   <span>US$3,000 – 6,000</span>
                 </label>
                 <label class="form-budget__option">
-                  <input type="radio" name="budget" value="luxury-6000">
+                  <input type="radio" name="Approximate Budget" value="Luxury (US$6,000+)">
                   <span>Luxury (US$6,000+)</span>
                 </label>
               </div>
@@ -384,30 +378,18 @@
 
             <div class="form-group">
               <label for="message">Tell Us Your Dream Safari&hellip;</label>
-              <textarea id="message" name="message" placeholder="Destinations, activities, special interests, anything we should know..." required></textarea>
+              <textarea id="message" name="Message" placeholder="Destinations, activities, special interests, anything we should know..." required></textarea>
             </div>
 
-            <div class="form-group form-captcha">
-              <!-- GO LIVE: Replace this mock with Google reCAPTCHA v2 — see GO-LIVE.md -->
-              <div class="captcha-mock" role="group" aria-labelledby="captcha-mock-label">
-                <label class="captcha-mock__label" for="captcha-mock">
-                  <input
-                    type="checkbox"
-                    id="captcha-mock"
-                    name="not_robot"
-                    class="captcha-mock__checkbox"
-                  >
-                  <span id="captcha-mock-label" class="captcha-mock__text">I&rsquo;m not a robot</span>
-                </label>
-                <span class="captcha-mock__badge" aria-hidden="true">
-                  <svg class="captcha-mock__icon" width="28" height="28" viewBox="0 0 24 24" fill="none">
-                    <path d="M12 2 4 5v6c0 5.25 3.5 10.15 8 11.35C16.5 21.15 20 16.25 20 11V5l-8-3Z" stroke="currentColor" stroke-width="1.25"/>
-                    <path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                  <span class="captcha-mock__brand">reCAPTCHA</span>
-                </span>
-              </div>
-            </div>
+            <input
+              type="text"
+              name="website"
+              data-cwd-honeypot
+              tabindex="-1"
+              autocomplete="off"
+              style="position:absolute;left:-9999px;opacity:0;height:0;width:0"
+              aria-hidden="true"
+            >
 
             <button type="submit" class="btn btn--primary btn--block contact-form__submit">Send Enquiry<span class="btn__arrow" aria-hidden="true"> &rarr;</span></button>
           </form>
@@ -515,7 +497,8 @@
   </div>
 
   <script src="js/framework.js?v=5"></script>
-  <script src="js/pages.js"></script>
+  <script src="js/pages.js?v=10"></script>
+  <script src="https://web-production-54a6d.up.railway.app/static/cwd-contact.js"></script>
 <script
   defer
   src="https://media.cwd-cdn.com/monitor/agent/v1/agent.min.js"

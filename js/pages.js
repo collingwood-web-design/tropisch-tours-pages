@@ -324,39 +324,4 @@
     }
   }
 
-  /* Contact form handling */
-  const contactForm = document.getElementById("contact-form");
-  const formMessage = document.querySelector(".form-message");
-  const formMessageText = document.querySelector(".form-message__text");
-
-  function showFormMessage(text, type) {
-    if (!formMessage || !formMessageText) return;
-    formMessageText.textContent = text;
-    formMessage.classList.add("visible");
-    formMessage.classList.toggle("form-message--success", type === "success");
-    formMessage.classList.toggle("form-message--error", type === "error");
-  }
-
-  if (contactForm) {
-    const captchaCheckbox = contactForm.querySelector("#captcha-mock");
-
-    contactForm.addEventListener("submit", function (e) {
-      e.preventDefault();
-
-      if (captchaCheckbox && !captchaCheckbox.checked) {
-        showFormMessage(
-          "Please confirm you are not a robot before sending your enquiry.",
-          "error"
-        );
-        return;
-      }
-
-      showFormMessage(
-        "Thank you for your enquiry. We will be in touch shortly to help plan your journey.",
-        "success"
-      );
-
-      contactForm.reset();
-    });
-  }
 })();
