@@ -2393,13 +2393,14 @@
 
 .contact-form__status {
   margin: 0 0 var(--space-md);
-  padding: 0.9rem 1rem;
-  font-size: 0.92rem;
-  line-height: 1.55;
+  padding: 0.95rem 1.05rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.45;
   border-radius: 0.5rem;
-  background-color: rgba(30, 58, 47, 0.06);
+  background-color: rgba(30, 58, 47, 0.08);
   color: var(--color-primary);
-  border: 1px solid rgba(30, 58, 47, 0.12);
+  border: 1px solid rgba(30, 58, 47, 0.18);
 }
 
 .contact-form__status[hidden] {
